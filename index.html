@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcanvil</title>
+<style>
+:root{--bg:#efe6d6;--paper:#fffdf8;--ink:#2a2724;--soft:#6a6259;--accent:#2f6148}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 56px}
+.sheet{background:var(--paper);border-radius:16px;padding:24px}
+h1{font-size:clamp(1.6rem,6vw,2.1rem);line-height:1.2;margin:0 0 16px;overflow-wrap:break-word}
+h2{font-size:1.25rem;line-height:1.3;margin:28px 0 8px;color:var(--accent)}
+p{margin:0 0 12px;overflow-wrap:anywhere}
+a{color:var(--accent)}
+.game{display:flex;gap:16px;align-items:flex-start}
+.game img{width:88px;height:88px;border-radius:18px;flex:none}
+.game h2{margin-top:0}
+.soft{color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<h1>Arcanvil</h1>
+<p>Небольшие игры для Android.</p>
+<section class="sheet game">
+<img src="sudoku/icon.png" alt="" width="88" height="88">
+<div>
+<h2>Судоку без интернета: от двора до чемпиона</h2>
+<p>Судоку с крупными цифрами, понятными подсказками и турнирами. Играть можно без сети.</p>
+<p><a href="sudoku/privacy/">Политика конфиденциальности</a></p>
+</div>
+</section>
+<p class="soft" style="margin-top:24px">Почта: <a href="mailto:arcanvilgames@yandex.com">arcanvilgames@yandex.com</a></p>
+</main>
+</body>
+</html>
